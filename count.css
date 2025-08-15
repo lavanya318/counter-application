@@ -1,0 +1,22 @@
+html,body{
+    margin-top: 10%;
+    margin-left: 20%;
+    background-color: pink;
+}
+#counter{
+    margin-left: 8%;
+}
+.btn{
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.increment{
+    background-color: blueviolet;
+}
+.reset{
+    background-color: chartreuse;
+}
+.decrement{
+    background-color: cornflowerblue;
+}
